@@ -1,0 +1,33 @@
+{
+  "classes": [
+    "bateria",
+    "cable",
+    "conector",
+    "llave_hexagonal",
+    "multimetro",
+    "vacio"
+  ],
+  "rows": 4,
+  "cols": 8,
+  "hog": {
+    "win_size": [
+      72,
+      96
+    ],
+    "block_size": [
+      16,
+      16
+    ],
+    "block_stride": [
+      8,
+      8
+    ],
+    "cell_size": [
+      8,
+      8
+    ],
+    "nbins": 9
+  },
+  "train_accuracy": 1.0,
+  "total_samples": 480
+}

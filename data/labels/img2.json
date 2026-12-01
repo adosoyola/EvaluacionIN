@@ -1,0 +1,198 @@
+{
+  "filas": 4,
+  "columnas": 8,
+  "posiciones": [
+    {
+      "posicion": 1,
+      "fila": 1,
+      "columna": 1,
+      "clase": "bateria"
+    },
+    {
+      "posicion": 2,
+      "fila": 1,
+      "columna": 2,
+      "clase": "bateria"
+    },
+    {
+      "posicion": 3,
+      "fila": 1,
+      "columna": 3,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 4,
+      "fila": 1,
+      "columna": 4,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 5,
+      "fila": 1,
+      "columna": 5,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 6,
+      "fila": 1,
+      "columna": 6,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 7,
+      "fila": 1,
+      "columna": 7,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 8,
+      "fila": 1,
+      "columna": 8,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 9,
+      "fila": 2,
+      "columna": 1,
+      "clase": "llave_hexagonal"
+    },
+    {
+      "posicion": 10,
+      "fila": 2,
+      "columna": 2,
+      "clase": "conector"
+    },
+    {
+      "posicion": 11,
+      "fila": 2,
+      "columna": 3,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 12,
+      "fila": 2,
+      "columna": 4,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 13,
+      "fila": 2,
+      "columna": 5,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 14,
+      "fila": 2,
+      "columna": 6,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 15,
+      "fila": 2,
+      "columna": 7,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 16,
+      "fila": 2,
+      "columna": 8,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 17,
+      "fila": 3,
+      "columna": 1,
+      "clase": "conector"
+    },
+    {
+      "posicion": 18,
+      "fila": 3,
+      "columna": 2,
+      "clase": "multimetro"
+    },
+    {
+      "posicion": 19,
+      "fila": 3,
+      "columna": 3,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 20,
+      "fila": 3,
+      "columna": 4,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 21,
+      "fila": 3,
+      "columna": 5,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 22,
+      "fila": 3,
+      "columna": 6,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 23,
+      "fila": 3,
+      "columna": 7,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 24,
+      "fila": 3,
+      "columna": 8,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 25,
+      "fila": 4,
+      "columna": 1,
+      "clase": "multimetro"
+    },
+    {
+      "posicion": 26,
+      "fila": 4,
+      "columna": 2,
+      "clase": "multimetro"
+    },
+    {
+      "posicion": 27,
+      "fila": 4,
+      "columna": 3,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 28,
+      "fila": 4,
+      "columna": 4,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 29,
+      "fila": 4,
+      "columna": 5,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 30,
+      "fila": 4,
+      "columna": 6,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 31,
+      "fila": 4,
+      "columna": 7,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 32,
+      "fila": 4,
+      "columna": 8,
+      "clase": "vacio"
+    }
+  ]
+}

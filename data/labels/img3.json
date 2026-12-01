@@ -1,0 +1,198 @@
+{
+  "filas": 4,
+  "columnas": 8,
+  "posiciones": [
+    {
+      "posicion": 1,
+      "fila": 1,
+      "columna": 1,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 2,
+      "fila": 1,
+      "columna": 2,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 3,
+      "fila": 1,
+      "columna": 3,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 4,
+      "fila": 1,
+      "columna": 4,
+      "clase": "conector"
+    },
+    {
+      "posicion": 5,
+      "fila": 1,
+      "columna": 5,
+      "clase": "bateria"
+    },
+    {
+      "posicion": 6,
+      "fila": 1,
+      "columna": 6,
+      "clase": "conector"
+    },
+    {
+      "posicion": 7,
+      "fila": 1,
+      "columna": 7,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 8,
+      "fila": 1,
+      "columna": 8,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 9,
+      "fila": 2,
+      "columna": 1,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 10,
+      "fila": 2,
+      "columna": 2,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 11,
+      "fila": 2,
+      "columna": 3,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 12,
+      "fila": 2,
+      "columna": 4,
+      "clase": "bateria"
+    },
+    {
+      "posicion": 13,
+      "fila": 2,
+      "columna": 5,
+      "clase": "cable"
+    },
+    {
+      "posicion": 14,
+      "fila": 2,
+      "columna": 6,
+      "clase": "conector"
+    },
+    {
+      "posicion": 15,
+      "fila": 2,
+      "columna": 7,
+      "clase": "multimetro"
+    },
+    {
+      "posicion": 16,
+      "fila": 2,
+      "columna": 8,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 17,
+      "fila": 3,
+      "columna": 1,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 18,
+      "fila": 3,
+      "columna": 2,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 19,
+      "fila": 3,
+      "columna": 3,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 20,
+      "fila": 3,
+      "columna": 4,
+      "clase": "cable"
+    },
+    {
+      "posicion": 21,
+      "fila": 3,
+      "columna": 5,
+      "clase": "cable"
+    },
+    {
+      "posicion": 22,
+      "fila": 3,
+      "columna": 6,
+      "clase": "conector"
+    },
+    {
+      "posicion": 23,
+      "fila": 3,
+      "columna": 7,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 24,
+      "fila": 3,
+      "columna": 8,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 25,
+      "fila": 4,
+      "columna": 1,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 26,
+      "fila": 4,
+      "columna": 2,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 27,
+      "fila": 4,
+      "columna": 3,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 28,
+      "fila": 4,
+      "columna": 4,
+      "clase": "cable"
+    },
+    {
+      "posicion": 29,
+      "fila": 4,
+      "columna": 5,
+      "clase": "llave_hexagonal"
+    },
+    {
+      "posicion": 30,
+      "fila": 4,
+      "columna": 6,
+      "clase": "llave_hexagonal"
+    },
+    {
+      "posicion": 31,
+      "fila": 4,
+      "columna": 7,
+      "clase": "vacio"
+    },
+    {
+      "posicion": 32,
+      "fila": 4,
+      "columna": 8,
+      "clase": "vacio"
+    }
+  ]
+}
