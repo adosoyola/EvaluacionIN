@@ -1,0 +1,21 @@
+# Entorno virtual y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datos locales, recortes, modelos y salidas generadas
+data/raw/
+data/labels/
+data/rectified/
+data/crops/
+data/manifests/
+data/test/
+models/
+outputs/
+
+# Archivos del sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
