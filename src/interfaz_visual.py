@@ -151,7 +151,7 @@ HTML_PAGE = """<!DOCTYPE html>
 </head>
 <body>
   <div style="max-width:1300px; margin:0 auto;">
-    <h1>Inspección Visual de Bandeja (OpenCV + HOG/SVM + Consulta)</h1>
+    <h1>Interfaz visual</h1>
     <div class="layout">
       <div class="card">
         <h2>Resultado Visual de Detección</h2>

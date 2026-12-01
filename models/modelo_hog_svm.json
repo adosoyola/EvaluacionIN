@@ -29,5 +29,5 @@
     "nbins": 9
   },
   "train_accuracy": 1.0,
-  "total_samples": 480
+  "total_samples": 320
 }
